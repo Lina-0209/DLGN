@@ -14,7 +14,7 @@
 
 - **明确的“训练—逻辑执行”路径。** 固定稀疏连接与可学习运算 logits，将梯度优化连接到可检查的离散逻辑门选择。
 - **面向导出模型的配对评估。** 同时报告 soft 与 hard 模式，直接检验离散门选择对应的分类表现。
-- **模块化研究实现。** 数据嵌入、逻辑运算、网络层、训练、评估与导出相互分离，为 [Conv-DLGN](https://github.com/13710833172/Conv-DLGN) 和 [Logic-SNN](https://github.com/13710833172/Logic-SNN) 提供基础。
+- **模块化研究实现。** 数据嵌入、逻辑运算、网络层、训练、评估与导出相互分离，为 [Conv-DLGN](https://github.com/Lina-0209/Conv-DLGN) 和 [Logic-SNN](https://github.com/Lina-0209/All-Optical_Neuromorphic_Logic_Processing_Units) 提供基础。
 
 ## 方法概述
 

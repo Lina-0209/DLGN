@@ -14,7 +14,7 @@ Boolean logic offers an interpretable, discrete computational representation for
 
 1. **A reproducible differentiable-to-discrete pipeline.** Fixed sparse connectivity, trainable Boolean operator logits, checkpoint selection, and exact argmax gate export are implemented as inspectable modules.
 2. **Paired soft/hard assessment.** Every reported comparison evaluates a soft classifier against its corresponding exported gate network, directly measuring conversion fidelity.
-3. **Reusable logic-gate components.** Dataset embeddings, operator evaluation, sparse layers, class-group readout, and hard inference form a compact starting point for spatial [Conv-DLGN](https://github.com/13710833172/Conv-DLGN) and temporal [Logic-SNN](https://github.com/13710833172/Logic-SNN) variants.
+3. **Reusable logic-gate components.** Dataset embeddings, operator evaluation, sparse layers, class-group readout, and hard inference form a compact starting point for spatial [Conv-DLGN](https://github.com/Lina-0209/Conv-DLGN) and temporal [Logic-SNN](https://github.com/Lina-0209/All-Optical_Neuromorphic_Logic_Processing_Units) variants.
 
 ## Methodology
 
